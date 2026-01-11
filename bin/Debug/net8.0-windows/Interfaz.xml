@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Interfaz>
+	<Control tipo="Label" nombre="lblTitulo" texto="Sistema de Gestión Dinámica" x="20" y="20" ancho="300" alto="30" />
+
+	<Control tipo="DataGridView" nombre="dgvDatos" texto="" x="20" y="60" ancho="500" alto="180" />
+
+	<Control tipo="GroupBox" nombre="grpAcciones" texto="Panel de Control" x="20" y="260" ancho="500" alto="100">
+
+		<Control tipo="Button" nombre="btnAnadir" texto="Añadir" x="30" y="40" ancho="120" alto="40" />
+		<Control tipo="Button" nombre="btnEditar" texto="Editar" x="180" y="40" ancho="120" alto="40" />
+		<Control tipo="Button" nombre="btnEliminar" texto="Eliminar" x="330" y="40" ancho="120" alto="40" />
+
+	</Control>
+</Interfaz>

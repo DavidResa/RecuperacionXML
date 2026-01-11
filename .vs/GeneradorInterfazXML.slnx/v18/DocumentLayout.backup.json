@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\davic\\Desktop\\Rey Fernando\\A\u00F1o 2\\Interfaces\\PracticaRecuperacionXML\\GeneradorInterfazXML\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B42EA810-FF2F-46BF-AF5F-06F63DBF8B31}|GeneradorInterfazXML.csproj|c:\\users\\davic\\desktop\\rey fernando\\a\u00F1o 2\\interfaces\\practicarecuperacionxml\\generadorinterfazxml\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B42EA810-FF2F-46BF-AF5F-06F63DBF8B31}|GeneradorInterfazXML.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B42EA810-FF2F-46BF-AF5F-06F63DBF8B31}|GeneradorInterfazXML.csproj|c:\\users\\davic\\desktop\\rey fernando\\a\u00F1o 2\\interfaces\\practicarecuperacionxml\\generadorinterfazxml\\interfaz.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B42EA810-FF2F-46BF-AF5F-06F63DBF8B31}|GeneradorInterfazXML.csproj|solutionrelative:interfaz.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B42EA810-FF2F-46BF-AF5F-06F63DBF8B31}|GeneradorInterfazXML.csproj|c:\\users\\davic\\desktop\\rey fernando\\a\u00F1o 2\\interfaces\\practicarecuperacionxml\\generadorinterfazxml\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B42EA810-FF2F-46BF-AF5F-06F63DBF8B31}|GeneradorInterfazXML.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B42EA810-FF2F-46BF-AF5F-06F63DBF8B31}|GeneradorInterfazXML.csproj|c:\\users\\davic\\desktop\\rey fernando\\a\u00F1o 2\\interfaces\\practicarecuperacionxml\\generadorinterfazxml\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B42EA810-FF2F-46BF-AF5F-06F63DBF8B31}|GeneradorInterfazXML.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\davic\\Desktop\\Rey Fernando\\A\u00F1o 2\\Interfaces\\PracticaRecuperacionXML\\GeneradorInterfazXML\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\davic\\Desktop\\Rey Fernando\\A\u00F1o 2\\Interfaces\\PracticaRecuperacionXML\\GeneradorInterfazXML\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T19:09:14.028Z",
+              "IsPinned": true,
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\davic\\Desktop\\Rey Fernando\\A\u00F1o 2\\Interfaces\\PracticaRecuperacionXML\\GeneradorInterfazXML\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\davic\\Desktop\\Rey Fernando\\A\u00F1o 2\\Interfaces\\PracticaRecuperacionXML\\GeneradorInterfazXML\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T19:04:06.351Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Interfaz.xml",
+              "DocumentMoniker": "C:\\Users\\davic\\Desktop\\Rey Fernando\\A\u00F1o 2\\Interfaces\\PracticaRecuperacionXML\\GeneradorInterfazXML\\Interfaz.xml",
+              "RelativeDocumentMoniker": "Interfaz.xml",
+              "ToolTip": "C:\\Users\\davic\\Desktop\\Rey Fernando\\A\u00F1o 2\\Interfaces\\PracticaRecuperacionXML\\GeneradorInterfazXML\\Interfaz.xml",
+              "RelativeToolTip": "Interfaz.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-01-10T19:05:37.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\davic\\Desktop\\Rey Fernando\\A\u00F1o 2\\Interfaces\\PracticaRecuperacionXML\\GeneradorInterfazXML\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\davic\\Desktop\\Rey Fernando\\A\u00F1o 2\\Interfaces\\PracticaRecuperacionXML\\GeneradorInterfazXML\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T18:51:47.081Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

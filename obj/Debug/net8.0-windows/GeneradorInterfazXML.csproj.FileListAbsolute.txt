@@ -1,0 +1,17 @@
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\bin\Debug\net8.0-windows\GeneradorInterfazXML.exe
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\bin\Debug\net8.0-windows\Interfaz.xml
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\bin\Debug\net8.0-windows\GeneradorInterfazXML.deps.json
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\bin\Debug\net8.0-windows\GeneradorInterfazXML.runtimeconfig.json
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\bin\Debug\net8.0-windows\GeneradorInterfazXML.dll
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\bin\Debug\net8.0-windows\GeneradorInterfazXML.pdb
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\obj\Debug\net8.0-windows\GeneradorInterfazXML.Form1.resources
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\obj\Debug\net8.0-windows\GeneradorInterfazXML.csproj.GenerateResource.cache
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\obj\Debug\net8.0-windows\GeneradorInterfazXML.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\obj\Debug\net8.0-windows\GeneradorInterfazXML.AssemblyInfoInputs.cache
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\obj\Debug\net8.0-windows\GeneradorInterfazXML.AssemblyInfo.cs
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\obj\Debug\net8.0-windows\GeneradorInterfazXML.csproj.CoreCompileInputs.cache
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\obj\Debug\net8.0-windows\GeneradorInterfazXML.dll
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\obj\Debug\net8.0-windows\refint\GeneradorInterfazXML.dll
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\obj\Debug\net8.0-windows\GeneradorInterfazXML.pdb
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\obj\Debug\net8.0-windows\GeneradorInterfazXML.genruntimeconfig.cache
+C:\Users\davic\Desktop\Rey Fernando\Año 2\Interfaces\PracticaRecuperacionXML\GeneradorInterfazXML\obj\Debug\net8.0-windows\ref\GeneradorInterfazXML.dll
